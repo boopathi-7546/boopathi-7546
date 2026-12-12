@@ -33,8 +33,6 @@
 | Project | Description | Tech | Link |
 | --- | --- | --- | --- |
 | Digital Twin & Interview Readiness Platform | Digital twin and interview readiness platform | React, Spring Boot, MySQL, Gemini AI, Docker/Kubernetes CI/CD | [Ai-digital-twin-platform](https://github.com/boopathi-7546/Ai-digital-twin-platform) |
-| TransitPulse | AI bus bunching prediction and rebalancing (HackFusion 2026) | AI, Transit Analytics | TODO: add repo link |
-| EdgeInspect | Defect detection and operator safety monitoring | YOLOv8, DeepSORT | TODO: add repo link |
 | VisionTrack AI | Object detection and tracking web app | Computer Vision, Web | [VisionTrack_AI](https://github.com/boopathi-7546/VisionTrack_AI) |
 | HarpAI | Chatbot with hybrid semantic/keyword search | Flask, Hybrid Search | [HarpAI](https://github.com/boopathi-7546/HarpAI) |
 
@@ -58,12 +56,6 @@
   <img alt="Boopathi GitHub streak stats showing total contributions, current streak, and longest streak" src="https://streak-stats.demolab.com/?user=boopathi-7546&hide_border=true&theme=tokyonight" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=boopathi-7546&theme=tokyo-night&hide_border=true&days=30" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=boopathi-7546&theme=minimal&hide_border=true&days=30&color=0284c7&line=06b6d4&point=0284c7" />
-  <img alt="Boopathi GitHub activity graph for the last 30 days" src="https://github-readme-activity-graph.vercel.app/graph?username=boopathi-7546&theme=tokyo-night&hide_border=true&days=30" />
-</picture>
-
 *Stats update automatically.*
 
 ## Problem Solving
@@ -74,11 +66,8 @@ I practise Data Structures and Algorithms in Java on LeetCode and sync solutions
 
 - DSA in Java (structured 12-week plan)
 - Customising the open-source LeetHub extension to save multiple solutions per problem
-- TODO: confirm any additional items to list here before publishing
 
 ## Certifications
-
-> **TODO: verify** all certifications and dates/details before publishing.
 
 - NPTEL (Java)
 - Infosys Springboard
